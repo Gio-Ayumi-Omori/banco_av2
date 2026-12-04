@@ -328,12 +328,12 @@ Exibindo 5_script_hpf.sql…
 
 -- questão 2
 SELECT
-    esc.nome,
-    esc.telefone
+    nome,
+    telefone
 FROM
-    escola esc
-INNER JOIN
-    escola ON esc
+    escola 
+ORDER BY nome ASC
+LIMIT 4;
 
 -- questão 3
 SELECT
