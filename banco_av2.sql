@@ -349,10 +349,10 @@ ORDER BY p.nome ASC;
 
 -- questão 5
 SELECT
-    a.nome,
+    a.nome AS nome_aluno,
     a.data_nascimento,
     t.serie,
-    e.nome
+    e.nome AS nome_escola
 FROM
     aluno a
 INNER JOIN
