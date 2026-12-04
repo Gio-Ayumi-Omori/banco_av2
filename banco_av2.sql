@@ -337,9 +337,9 @@ INNER JOIN
 
 -- questão 3
 SELECT
-    p.nome,
+    p.nome AS nome_professor,
     p.email,
-    e.nome
+    e.nome AS nome_escola
 FROM
     professor p
 INNER JOIN
